@@ -1,4 +1,4 @@
-# Database Anomaly Detection using Isolation Forest
+# AI-Driven Framework for Robust Anomaly Detection
 
 Detects abnormal behaviour in database performance metrics (traffic spikes, latency spikes, error bursts, connection drops) with an unsupervised **Isolation Forest** model.
 
@@ -62,9 +62,9 @@ db-anomaly-isolation-forest/
 └── requirements.txt
 ```
 
-## Team
+## Research & recognition
 
-Developed as a team project with four members.
+This is a team research project (4 members). The paper won the **Best Paper Award** at **NCAIDIET 2025**, SNS College of Technology, Coimbatore.
 <!-- Contributors: add teammates' names / GitHub profiles here -->
 
 ## Author
